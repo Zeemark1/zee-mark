@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZEE MARK | Wholesale Electronics</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      color: #172033;
+    }
+    header {
+      background: #101c35;
+      color: white;
+      padding: 22px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    header h1 { margin: 0; color: #f5b82e; }
+    .hero {
+      background: #172b50;
+      color: white;
+      padding: 65px 6%;
+      text-align: center;
+    }
+    .hero h2 { font-size: 36px; margin: 0 0 15px; }
+    .hero p { color: #dce4f4; }
+    .hero a {
+      display: inline-block;
+      background: #f5b82e;
+      color: #101c35;
+      padding: 13px 28px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    .products { padding: 35px 6%; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .product {
+      background: white;
+      border-radius: 10px;
+      padding: 25px 12px;
+      text-align: center;
+      border: 1px solid #e5e8ef;
+    }
+    .product h3 { margin-bottom: 8px; }
+    .price { color: #147d50; font-weight: bold; }
+    footer {
+      background: #101c35;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 35px;
+    }
+    @media (min-width: 768px) {
+      .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ZEE MARK</h1>
+    <span>Wholesale Electronics – Sri Lanka</span>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to ZEE MARK</h2>
+    <p>Your Wholesale Electronics Partner in Sri Lanka</p>
+    <a href="#products">SHOP NOW</a>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Our Products</h2>
+    <div class="grid">
+      <div class="product">
+        <h3>Electronics</h3>
+        <p>Wholesale Products</p>
+        <p class="price">LKR</p>
+      </div>
+      <div class="product">
+        <h3>Mobile Accessories</h3>
+        <p>Wholesale Products</p>
+        <p class="price">LKR</p>
+      </div>
+      <div class="product">
+        <h3>Audio Products</h3>
+        <p>Wholesale Products</p>
+        <p class="price">LKR</p>
+      </div>
+      <div class="product">
+        <h3>Accessories</h3>
+        <p>Wholesale Products</p>
+        <p class="price">LKR</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 ZEE MARK. All Rights Reserved.</p>
+    <p>Wholesale Electronics – Sri Lanka</p>
+  </footer>
+</body>
+</html>
